@@ -1,0 +1,17 @@
+[package]
+name = "durparse"
+version = "0.1.0"
+edition = "2021"
+authors = ["L. Ribeiro"]
+license = "MIT"
+description = "Parse compact human durations into seconds or milliseconds."
+
+[lib]
+name = "durparse"
+path = "src/lib.rs"
+
+[[bin]]
+name = "durparse"
+path = "src/main.rs"
+
+[dependencies]
